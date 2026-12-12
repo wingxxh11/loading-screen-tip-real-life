@@ -26,9 +26,11 @@ A chairdrobe (3,3,2,2,3)=13: respawning parse cost.
 B inbox-spawn (3,2,3,3,2)=13: brief-example crowded family.
 The brief itself names laundry/inbox/rent-day as examples, so
 plain versions of those families crowd; H escapes through the
-specific sock-count mechanism. H vs K is sheet-tied and decided
-by the CAP-44 blind duel recorded in the lane gate sheet; the
-winner constant below is the duel winner.
+specific sock-count mechanism. H vs K is sheet-tied; the CAP-44
+blind duel (32 duels/judge, seed 91612) is recorded in the lane
+gate sheet, and the strict technician judge scored H (3,3,3,3,3)
+over K (3,3,2,2,3), C3 deciding. The winner constant below is
+the duel winner.
 """
 
 CANDIDATES = {
